@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701458914377",
+    "project_id": "retrofit-23bcb",
+    "storage_bucket": "retrofit-23bcb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701458914377:android:473a4e641eae2f317a7398",
+        "android_client_info": {
+          "package_name": "com.example.retrofit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDO_BTYj0merV-DK6ttap1zjtrAciTFtm8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
